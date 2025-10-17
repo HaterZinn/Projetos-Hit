@@ -1,1 +1,5 @@
-print("Hello world") 
+# BIBLIOTECAS NECESSÁRIAS
+import random
+from time import sleep
+
+# CONFIGURAÇÕES DE JOGO
